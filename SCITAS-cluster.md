@@ -16,7 +16,7 @@
 
 9. Install all needed packages using: `pip install --no-cache-dir <package>`.
 
-As a reference, the needed packages are: `pytorch_lightning`, `wandb`, `imageio`, `hydra`, `scikit-image`.
+As a reference, the needed packages are: `pytorch_lightning`, `wandb`, `imageio`, `hydra`, `scikit-image`, `moviepy`, `imageio`.
 
 **WARNING**: `hydra` should be installed using `pip install --no-cache-dir hydra-core --upgrade`.
 
