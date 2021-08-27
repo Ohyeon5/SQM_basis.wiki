@@ -16,6 +16,12 @@
 
 9. Install all needed packages using: `pip install --no-cache-dir <package>`.
 
-10. Submit a job with the job script present in the repo: `sbatch run_config_2.run`.
+As a reference, the needed packages are: `pytorch_lightning`, `wandb`, `imageio`, `hydra`, `scikit-image`.
 
-11. Check its status in your queue using `Squeue`, or its output by running the `show_last_job.sh` script.
+**WARNING**: `hydra` should be installed using `pip install --no-cache-dir hydra-core --upgrade`.
+
+10. Configure Weights & Biases: `wandb login`.
+
+11. Submit a job with the job script present in the repo: `sbatch run_config_2.run`.
+
+12. Check its status in your queue using `Squeue`, or its output by running the `show_last_job.sh` script.
