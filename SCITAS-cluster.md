@@ -6,4 +6,8 @@
 
 4. Change the working directory to that of the repo: `cd SQM_basis`.
 
-4. Submit a job with the job script present in the repo: `sbatch run_config_2.run`. 
+5. Check which modules you need to load by first running: `module spider python`, then running `module spider python/<desired_semver_number>`.
+
+6. Load the required modules on an of the lines from the previous step, e.g.: `module load gcc/8.4.0 python 3.7.7`.
+
+7. Submit a job with the job script present in the repo: `sbatch run_config_2.run`. 
