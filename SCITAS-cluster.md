@@ -14,4 +14,8 @@
 
 8. Activate the virtual environment: `source venvs/<name_of_virtual_environment>/bin/activate`.
 
-9. Submit a job with the job script present in the repo: `sbatch run_config_2.run`. 
+9. Install all needed packages using: `pip install --no-cache-dir <package>`.
+
+10. Submit a job with the job script present in the repo: `sbatch run_config_2.run`.
+
+11. Check its status in your queue using `Squeue`, or its output by running the `show_last_job.sh` script.
