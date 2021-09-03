@@ -6,4 +6,4 @@ To test a network's performance on shuffled frames, you can run `python test-pha
 
 # Phase 2 testing
 
-In phase 2, the main objective is replicating the vernier dominance plot. To do so, simply run `python test.py`. The relevant configuration details are found in the `test_conf_1` folder.
+In phase 2, the main objective is replicating the vernier dominance plot. To do so, simply run `python test.py`. The relevant configuration details are found in the `test_conf` folder.
