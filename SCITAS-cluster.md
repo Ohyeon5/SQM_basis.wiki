@@ -8,7 +8,7 @@
 
 5. Check which modules you need to load by first running: `module spider python`, then running `module spider python/<desired_semver_number>`.
 
-6. Load the required modules on one of the lines from the previous step, e.g.: `module load gcc/8.4.0 python 3.7.7`.
+6. Load the required modules on one of the lines from the previous step, e.g.: `module load gcc/8.4.0 python/3.7.7`.
 
 7. Create a virtual environment to run your jobs in: `virtualenv --system-site-packages venvs/<name_of_virtual_environment>`.
 
